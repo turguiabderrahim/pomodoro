@@ -1,0 +1,119 @@
+/* src/App.css */
+.pomodoro-app {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #282c34; /* Dark background */
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.timer-display {
+  background-color: #3a3f47;
+  border-radius: 10px;
+  padding: 40px 60px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.session-type {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+  color: #92b8d0; /* A slightly lighter blue */
+}
+
+.time {
+  font-size: 4em;
+  font-weight: bold;
+  color: #61dafb; /* React blue */
+}
+
+.controls button {
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.controls button:hover {
+  background-color: #4ac1e8;
+}
+
+.session-count {
+  margin-top: 20px;
+  font-size: 1.1em;
+  color: #ccc;
+}
+/* Add this to your existing src/App.css */
+
+.session-info {
+  margin-top: 20px;
+  font-size: 1.1em;
+  color: #ccc;
+}
+
+.past-sessions {
+  margin-top: 40px;
+  width: 80%; /* Adjust as needed */
+  max-width: 600px;
+  background-color: #3a3f47;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.past-sessions h2 {
+  color: #61dafb;
+  margin-bottom: 15px;
+}
+
+.past-sessions ul {
+  list-style: none;
+  padding: 0;
+  max-height: 200px; /* Make it scrollable if too many sessions */
+  overflow-y: auto;
+  border-top: 1px solid #4f555e;
+  padding-top: 10px;
+}
+
+.past-sessions li {
+  background-color: #282c34;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  text-align: left;
+  font-size: 0.9em;
+}
+
+.past-sessions li strong {
+  color: #92b8d0;
+}
+/* Add this to your existing src/App.css */
+
+.clear-data-button {
+  background-color: #dc3545; /* Red color for caution */
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin-top: 20px;
+  border-radius: 5px;
+  font-size: 0.9em;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.clear-data-button:hover {
+  background-color: #c82333; /* Darker red on hover */
+}
